@@ -1,0 +1,12 @@
+# Local Codex / Claude artifacts
+codex_last.md
+codex_smoke.md
+*.log
+
+# OS cruft
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Node (in case anyone adds tooling)
+node_modules/
